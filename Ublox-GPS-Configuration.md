@@ -6,5 +6,5 @@
 2. Plug in the GPS module via USB
 3. Allow Windows to install the device
 4. Open the U-center Windows software
-5. Connect to the GPS using the Sensor API (Receiver -> Sensor API)
-6. Use Tools -> GNSS Configuration to upload the Ublox configuration file to the GPS.
+5. Connect to the GPS using the options in Receiver.  Default should be a COM port and baud 9600.
+6. Use Tools -> GNSS Configuration to upload the Ublox configuration file to the GPS.  Select the downloaded configuration file, then click "File > GNSS"
